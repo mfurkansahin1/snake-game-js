@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double+Ink:wght@100..900&display=swap');
+
+body{
+    font-family: "Bitcount Grid Double Ink", sans-serif;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: white;
+
+}
+
+
+
+
+.wrapper{
+    width: 65vmin;
+    height: 70vmin;
+    background-color: #293447;
+    border-radius: 5px;
+}    
+
+.game-details {
+
+    color: #b8c6dc;
+    font-size: 1.2rem;
+    font-weight: 500;
+    padding: 20px 27px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+.play-board{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template: repeat(30, 1fr) / repeat(30, 1fr);
+    background: #212837; 
+}
+
+.play-board .food{
+    background-color: red;
+}
+
+.play-board .head {
+    background-color: blue;
+}
